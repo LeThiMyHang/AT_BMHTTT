@@ -1,0 +1,5 @@
+pair_id,folder,reason
+4532_2,dataset_final_sorted/CWE-327/java,identical_before_after
+1896_3,dataset_final_sorted/CWE-434/java,identical_before_after
+1893_2,dataset_final_sorted/CWE-502/java,identical_before_after
+1897_1,dataset_final_sorted/CWE-862/java,identical_before_after
