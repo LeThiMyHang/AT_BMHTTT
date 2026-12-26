@@ -1,0 +1,29 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "torch": "2.15.0"
+  },
+  "bootstrap_seed": 2026,
+  "threshold_original": 0.5,
+  "files": {
+    "owasp_test_predictions.csv": "2aae9437297a6c0cf399297d6232057cd3be56db355c4dcd50b05436051cd61b",
+    "external_datasets/guo_test_predictions.csv": "2068ceec1f572bf361ba941e7edc91c2c16f510dd919a40c32b1694516d1578a",
+    "external_datasets/juliet_test_predictions.csv": "3ab51cac007848254e68ff0e0444d0148748252436c16e4fe882b8303a97b745",
+    "external_datasets/crossvul_test_predictions.csv": "dac0282b04dabffd57e746c7080734032ab2754f964bd74b1fd772cbdb5ed1bf",
+    "vocab.json": "08e1aa80efb13cdd40c1867ab3116453daacd1a5765b0f112453a344eb7f2cd3",
+    "context_config.json": "9bb9903e2aa8d40cdb09d983a7e23423e5d9cc88b7f328559c348612b4cd5589",
+    "input_config.json": "e76523a9f967c291f3aa342ab9f964caf5bc2fdd09c89f790718cf814ed40270",
+    "owasp_test_v3.csv": "5ff48402a95f5ef07b5de5348ff571c0328a725592bbb14314de608bc9ce0b3e",
+    "cnn_best.pt": "4d7a013600f7de32e55763a1fdb19afd43baaeee8af34f4ef274b2c08dc629ad",
+    "bilstm_fast_best.pt": "204c00a95bb23f2fd65fcba7dbe99cb7c930a7bc4007a0c9c4f4f7f91420761a",
+    "tfidf_lr_model.joblib": "59a73d5ee280408c779e7bf6ba20f2865a809975746251d71cddc48f1efc224b",
+    "ablation_seq_best.pt": "0da437aaf0d1fba84b157eb2c591c3023b08b74ea110d04baa1dc3160975027d",
+    "ablation_ctx_best.pt": "2f5164240de74d72c18ac2eba8af96cbcfa77074a70ed0fc8222374bc7415590",
+    "context_bilstm_best.pt": "72f3c1027fe089a332c52c77ee3f9492b8b6d1e9f5b649b33356dd073508655b"
+  }
+}
