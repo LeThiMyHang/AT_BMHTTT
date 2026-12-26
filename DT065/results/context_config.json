@@ -1,0 +1,144 @@
+{
+    "feature_names": [
+        "token_count",
+        "source_count",
+        "sink_count",
+        "validation_count",
+        "condition_count",
+        "loop_count",
+        "assignment_count",
+        "comparison_count",
+        "weak_hash_literal_count",
+        "weak_cipher_literal_count",
+        "random_count",
+        "secure_random_count",
+        "cookie_security_api_count",
+        "source_before_sink_64",
+        "validation_before_sink_64"
+    ],
+    "window": 64,
+    "groups": {
+        "source_count": [
+            "getcookies",
+            "getheader",
+            "getheaders",
+            "getinputstream",
+            "getparameter",
+            "getparametermap",
+            "getparametervalues",
+            "getquerystring",
+            "getreader",
+            "readline"
+        ],
+        "sink_count": [
+            "evaluate",
+            "exec",
+            "execute",
+            "executequery",
+            "executeupdate",
+            "fileinputstream",
+            "fileoutputstream",
+            "print",
+            "println",
+            "search",
+            "write"
+        ],
+        "validation_count": [
+            "canonicalize",
+            "encodeforhtml",
+            "escapehtml",
+            "escapehtml4",
+            "forhtml",
+            "matches",
+            "normalize",
+            "preparestatement",
+            "replaceall",
+            "setint",
+            "setstring"
+        ],
+        "condition_count": [
+            "case",
+            "else",
+            "if",
+            "switch"
+        ],
+        "loop_count": [
+            "do",
+            "for",
+            "while"
+        ],
+        "assignment_count": [
+            "="
+        ],
+        "comparison_count": [
+            "!=",
+            "<",
+            "<=",
+            "==",
+            ">",
+            ">="
+        ],
+        "weak_hash_literal_count": [
+            "\"md2\"",
+            "\"md4\"",
+            "\"md5\"",
+            "\"sha\"",
+            "\"sha-1\"",
+            "\"sha1\""
+        ],
+        "weak_cipher_literal_count": [
+            "\"arcfour\"",
+            "\"des\"",
+            "\"desede\"",
+            "\"rc4\""
+        ],
+        "random_count": [
+            "nextdouble",
+            "nextfloat",
+            "nextint",
+            "random"
+        ],
+        "secure_random_count": [
+            "securerandom"
+        ],
+        "cookie_security_api_count": [
+            "sethttponly",
+            "setsecure"
+        ]
+    },
+    "mean": [
+        6.173320416552281,
+        0.7092874808620788,
+        1.308642711501152,
+        0.425204007323938,
+        1.6902290235103399,
+        0.37877742529122155,
+        2.8512077830524194,
+        1.6417624779603368,
+        0.023358490958964584,
+        0.024183688187827748,
+        0.20463935987200596,
+        0.1359784326885381,
+        0.36556275308897956,
+        0.1192343538007983,
+        0.3229645581885941
+    ],
+    "scale": [
+        0.3380994619005692,
+        0.3358276691838822,
+        0.5101928437747064,
+        0.43807879947131273,
+        0.4700714097601599,
+        0.4445962547587463,
+        0.35745075652742786,
+        0.48395242091451146,
+        0.13218802357030496,
+        0.12719278481332127,
+        0.3940943940023392,
+        0.3176534515738978,
+        0.5345019817043075,
+        0.26642095128307264,
+        0.46028799544662047
+    ],
+    "transform": "log1p_standardize"
+}
