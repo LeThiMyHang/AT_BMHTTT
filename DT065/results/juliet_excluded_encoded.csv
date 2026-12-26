@@ -1,0 +1,1 @@
+sample_id,case_id,file_name,original_method,cwe_id,label,clean_code,code_key,encoded_key,in_scope,token_count,length,unk_count,truncated,overlap_owasp
